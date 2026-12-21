@@ -103,12 +103,12 @@ jobs:
           git -C /tmp/denops.vim switch ${{ env.DENOPS_BRANCH }} || true
           git -C /tmp/denops.vim branch
 
-      - uses: rhysd/action-setup-vim@febef33995d6649302e9d88dda81e071b68f16a7 # v1.6.1
+      - uses: rhysd/action-setup-vim@6bdd3f21930f4d3603cae241f2addd0df566dad8 # v1.6.2
         id: vim
         with:
           version: "${{ matrix.host_version.vim }}"
 
-      - uses: rhysd/action-setup-vim@febef33995d6649302e9d88dda81e071b68f16a7 # v1.6.1
+      - uses: rhysd/action-setup-vim@6bdd3f21930f4d3603cae241f2addd0df566dad8 # v1.6.2
         id: nvim
         with:
           neovim: true
